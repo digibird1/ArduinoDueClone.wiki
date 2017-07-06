@@ -10,3 +10,7 @@ Preperation steps
 * board corner reference and board outline needs to be edited. 
 ![board corner and outline edited](https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19667605_10155377164253815_5835242654904683372_o.jpg?oh=b5e0d50497348807a85bee46a6c1c9d1&oe=59CEF054)
 
+* create the tab seperated list from the position file and turn locations to mills x1000 from in.
+https://macrofab.com/help/creating-managing-ordering-pcbs/required-design-files/
+* build manufacturers part list and in house macrofab parts list.
+
