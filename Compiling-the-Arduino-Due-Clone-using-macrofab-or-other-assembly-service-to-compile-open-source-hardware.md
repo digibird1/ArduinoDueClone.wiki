@@ -8,3 +8,5 @@ Preperation steps
 * create bom file in board editor.
 * position units can be created in in and *1000 to make it in mills
 * board corner reference and board outline needs to be edited. 
+![board corner and outline edited](https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19667605_10155377164253815_5835242654904683372_o.jpg?oh=b5e0d50497348807a85bee46a6c1c9d1&oe=59CEF054)
+
