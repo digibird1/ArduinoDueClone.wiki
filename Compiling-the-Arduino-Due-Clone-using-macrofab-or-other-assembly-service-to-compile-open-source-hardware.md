@@ -13,4 +13,7 @@ Preperation steps
 * create the tab seperated list from the position file and turn locations to mills x1000 from in.
 https://macrofab.com/help/creating-managing-ordering-pcbs/required-design-files/
 * build manufacturers part list and in house macrofab parts list.
-
+* choose smt cristals that 2x the load capacitence is slightly over capacitors attached.adafruit blog
+* choose macrofab parts to save assembly cost when possible.
+* 0603 components might be avalable from macrofab rather than 0805 machine assembly so smaller is better.
+* switch out switch
