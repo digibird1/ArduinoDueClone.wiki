@@ -17,3 +17,4 @@ https://macrofab.com/help/creating-managing-ordering-pcbs/required-design-files/
 * choose macrofab parts to save assembly cost when possible.
 * 0603 components might be avalable from macrofab rather than 0805 machine assembly so smaller is better.
 * switch out switch
+![xyrs mfpn table](https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19787332_10155377490213815_3394775592437391508_o.jpg?oh=6c4968bdce47940ade403228dd1ae363&oe=5A0621C4)
